@@ -193,7 +193,7 @@
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    margin: 120px auto 0px auto;
+    margin: 56px auto 0px auto;
     align-items: flex-start;
     justify-content: flex-start;
     padding: 0px 67px;
@@ -203,6 +203,16 @@
     border-radius: 44px;
     background: linear-gradient(180deg, #FBFBFB 50%, #EFEFEF 99.99%);
     box-shadow: 0 1px 4px 0 #FFF inset, 0 14px 34px -18px rgba(0, 0, 0, 0.28);
+}
+
+#about-title {
+    margin: 46px 48px 0px 48px;
+    color: #0A0A0A;
+    font-family: arial;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
 }
 
 .profile-top{
@@ -253,6 +263,43 @@
     font-style: normal;
     line-height: normal;
     letter-spacing: 0.32px;
+}
+
+.profile-socials {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    margin-bottom: 34px;
+    align-self: flex-end;
+}
+
+#email-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    text-decoration: none;
+}
+
+#github-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    text-decoration: none;
+}
+
+#facebook-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    text-decoration: none;
 }
 
 #skills-title {
